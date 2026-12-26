@@ -7,7 +7,6 @@ A full-stack return and refund management application built with **Java 21, Spri
 ![React](https://img.shields.io/badge/React-18-61DAFB)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Database-4169E1)
 ![Spring Security](https://img.shields.io/badge/Spring%20Security-Enabled-green)
-![License](https://img.shields.io/badge/License-MIT-blue)
 
 ---
 
